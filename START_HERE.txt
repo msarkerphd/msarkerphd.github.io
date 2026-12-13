@@ -1,0 +1,36 @@
+MAMUN SARKER | VERSION 22 — COMPLETE DEPLOYMENT
+
+Existing repository: https://github.com/msarkerphd/msarkerphd.github.io
+Live website: https://msarkerphd.github.io/
+
+1. Extract this ZIP (Windows: right-click > Extract All; iPad: tap ZIP in Files).
+2. Sign in to GitHub. Open https://github.com/msarkerphd/msarkerphd.github.io/upload/main
+3. Upload these four files to the ROOT of the main branch, not into a new folder:
+   index.html
+   academic-cv.pdf
+   sync_research.py
+   research_baseline.json
+4. Commit directly to main with a descriptive message, e.g. Update professional website to Version 22.
+   Do not delete existing profile.jpg, gallery photos, gallery.json, institution logos, or resume.
+   Do not upload the ZIP itself, setup notes, or a private CV.
+5. If research-sync.yml already exists at .github/workflows/research-sync.yml, leave it in place if identical.
+   Otherwise open https://github.com/msarkerphd/msarkerphd.github.io/new/main
+   Enter .github/workflows/research-sync.yml as the filename, copy all contents of research-sync.yml.txt
+   into the editor, and commit to main. The .txt copy is only for convenient browser setup.
+6. In Settings > Pages, select GitHub Actions as the source if using the supplied workflow.
+   Do not add a second deployment workflow. If you prefer static branch deployment, use main / (root)
+   instead; automatic research synchronization and logo discovery require the supplied workflow.
+7. Optional: configure OPENALEX_API_KEY in Settings > Secrets and variables > Actions.
+   Save as a repository secret, never in a public file. Keep any existing valid secret.
+8. Open https://github.com/msarkerphd/msarkerphd.github.io/actions
+   Select Research portfolio sync and deploy. A push to main triggers a run automatically.
+   If needed choose Run workflow > main > Run workflow. Check that build and deploy succeed.
+9. Visit the live site. Refresh if an old version appears. Verify slideshow, expertise thumbnails,
+   PDF download, contact links and mobile layout.
+
+Optional photo and logo setup: see GALLERY_SETUP.txt and V16_UPDATE.txt.
+Personal photographs and official logos are not supplied; the site uses your existing assets.
+The existing industry resume remains embedded in the HTML (not a separate new resume).
+Citation data depends on providers and indexing; missing values are not fabricated.
+Confirm publisher reuse permissions and review public-facing documents before publication.
+Both CV buttons now link to the same supplied public academic-cv.pdf.

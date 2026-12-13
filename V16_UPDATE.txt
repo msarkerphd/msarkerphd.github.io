@@ -1,0 +1,42 @@
+VERSION 16 — MAMUN SARKER PROFESSIONAL WEBSITE
+
+QUICK UPDATE (for an existing Version 15 or 14 site)
+Extract the quick update ZIP. Upload index.html, academic-cv.pdf, and
+sync_research.py to the root of your existing GitHub repository, replacing
+those files. Keep your existing profile.jpg, industry-resume.pdf, gallery
+photos, and GitHub workflow. Commit to main; if you deploy using the
+research-sync workflow, run it manually once to publish the update.
+
+Teaching cards cover UNL, NSTU and AIUB. AIUB: approximately 400 student
+enrollments (15 Chemistry sections + 1 Natural Science section), including
+partial Fall 2015–2016. UNL GTA and Fall 2026 lecture headcounts are kept
+separate; NSTU is cohort headcount. The public CV reflects the AIUB update.
+
+INSTITUTIONAL LOGOS (OPTIONAL)
+Neutral abbreviation badges are included by default, rather than unapproved
+university logos. The names link to official university sites. After obtaining
+permission and the official logo files, upload them to the repository root
+with these names: institution-unl.png, institution-nstu.png,
+institution-aiub.png, institution-du.png. SVG and WEBP are also supported
+(use the corresponding extension). The research-sync build automatically
+copies these files and populates the logo manifest in the published HTML.
+If deploying directly from main without the workflow, edit the JSON inside
+<script id="institution-logo-data" type="application/json"> in index.html,
+for example {"unl":"institution-unl.png","aiub":"institution-aiub.png"}.
+Use only the institution files you have permission to use. Preserve the
+original artwork and aspect ratio. The UNL licensing FAQ states that use
+of its trademarks requires permission: https://licensing.unl.edu/home/faqs/
+For other institutions, obtain guidance from their relevant offices.
+
+PUBLICATION FIGURES
+Figure credits and links are retained; verify publisher reuse permissions
+for publicly displaying reproduced figures. Editorial notes have been moved
+out of the public-facing website. Automatically discovered publications
+remain separate from the curated record, and unavailable metrics are not
+estimated.
+
+FULL PACKAGE
+Includes the HTML, public CV, synchronization script/workflow and setup
+instructions. Personal photographs and the existing industry resume are not
+included; retain your own copies in the repository. No private master CV,
+phone or referee contact information is included in the public CV.

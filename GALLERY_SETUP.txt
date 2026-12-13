@@ -1,0 +1,27 @@
+VERSION 13 – SCIENCE IN PRACTICE PHOTO GALLERY
+
+Upload index.html AND sync_research.py to your existing repository root.
+Keep your profile.jpg, CVs, figures, research_baseline.json and workflow.
+If you have never configured Version 10 automation, use the full package and SETUP.txt.
+
+Add actual JPEG photos with these exact names (do not duplicate .jpg):
+  gallery-lab.jpg          Synthetic chemistry
+  gallery-stm.jpg          Surface science & microscopy
+  gallery-conference.jpg   Scientific conferences
+  gallery-collaboration.jpg Research collaborations
+  gallery-teaching.jpg     Teaching & mentoring
+  gallery-milestone.jpg    Professional milestones
+Upload any number of these to the repository root (same folder as index.html).
+After deployment, available photos appear automatically; missing slots are hidden.
+If no photos are uploaded, the public gallery displays a short coming-soon message.
+Preview placeholders: open index.html locally or add ?gallery-preview=1#gallery to the deployed URL.
+
+Optional: upload gallery.json (example below) to customize captions and add more images.
+Use a JSON array, each entry with file, category, title, caption, and optionally date, location, credit, alt.
+Categories: Laboratory, Conferences, Collaboration, Teaching, Milestones.
+Image filenames must start with gallery- and end with .jpg, .jpeg, .png or .webp.
+Example:
+[
+  {"file":"gallery-lab.jpg","category":"Laboratory","title":"Synthetic chemistry","caption":"Replace with an accurate description","date":"","location":"","credit":"","alt":"Describe the photograph"}
+]
+Only upload photos you have permission to publish. Avoid visible confidential data or unpublished results, and obtain consent for identifiable people when appropriate. Strip location metadata if needed.

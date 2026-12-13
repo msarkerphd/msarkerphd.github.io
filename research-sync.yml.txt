@@ -1,0 +1,48 @@
+name: Research portfolio sync and deploy
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 13 * * 1,4'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages-research
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/configure-pages@v5
+      - name: Restore last successful data
+        uses: actions/cache@v4
+        with:
+          path: .research-cache
+          key: research-data-v10-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            research-data-v10-
+      - name: Sync research data and build website
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python sync_research.py
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
